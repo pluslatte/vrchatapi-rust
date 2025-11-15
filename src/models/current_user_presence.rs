@@ -19,7 +19,7 @@ pub struct CurrentUserPresence {
     )]
     pub avatar_thumbnail: Option<Option<String>>,
     #[serde(rename = "currentAvatarTags", skip_serializing_if = "Option::is_none")]
-    pub current_avatar_tags: Option<String>,
+    pub current_avatar_tags: Option<Vec<String>>,
     #[serde(rename = "displayName", skip_serializing_if = "Option::is_none")]
     pub display_name: Option<String>,
     #[serde(rename = "debugflag", skip_serializing_if = "Option::is_none")]
