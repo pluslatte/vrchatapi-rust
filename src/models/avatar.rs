@@ -41,7 +41,7 @@ pub struct Avatar {
     pub highest_price: Option<i32>,
     #[serde(rename = "id")]
     pub id: String,
-    #[serde(rename = "imageUrl")]
+    #[serde(rename = "imageUrl", default)]
     pub image_url: String,
     #[serde(rename = "listingDate", deserialize_with = "Option::deserialize")]
     pub listing_date: Option<String>,
@@ -67,7 +67,7 @@ pub struct Avatar {
     pub styles: models::AvatarStyles,
     #[serde(rename = "tags")]
     pub tags: Vec<String>,
-    #[serde(rename = "thumbnailImageUrl")]
+    #[serde(rename = "thumbnailImageUrl", default)]
     pub thumbnail_image_url: String,
     #[serde(rename = "unityPackageUrl")]
     pub unity_package_url: String,
